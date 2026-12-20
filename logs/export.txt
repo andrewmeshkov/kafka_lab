@@ -1,0 +1,9 @@
+vacancies log_end 150 messages 150 schema OK
+answers log_end 300 messages 150 schema OK
+iceberg 150 unique 150 duplicates 0 missing 0 extra 0
+namespaces [('stream',), ('silver',), ('bronze',), ('gold',)] snapshots 30
+grade {'unknown': 60, 'senior': 40, 'lead': 25, 'middle': 14, 'junior': 11}
+work_format {'офис': 37, 'удалённо': 75, 'не указано': 28, 'гибрид': 10}
+CSV sha256 41f2813af0c4d20c81c762808522eeeb401d8968fe753534b24f654e524aa67e
+first sent 2026-12-20T13:49:07.668+00:00 last answered 2026-12-20T13:53:46.714+00:00
+verified all fields of both topics, input order and sink

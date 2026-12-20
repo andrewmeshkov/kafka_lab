@@ -1,0 +1,5 @@
+*.csv -text
+*.ttf binary
+*.parquet binary
+*.pdf binary
+*.zip binary

@@ -1,0 +1,10 @@
+warehouse/
+catalog.db*
+Iceberg_Java_Tables.zip
+batch.json
+checkpoint
+sink_count
+__pycache__/
+*.aux
+*.out
+*.log

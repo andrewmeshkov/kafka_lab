@@ -1,0 +1,8 @@
+
+~ # docker ps; docker logs --tail 3 lab7 2>&1
+CONTAINER ID   IMAGE                       COMMAND                  CREATED              STATUS              PORTS     NAMES
+4fe78da9c7e7   apache/kafka-native:3.9.1   "/etc/kafka/docker/r…"   About a minute ago   Up About a minute             lab7
+[2026-12-20 13:47:20,680] INFO Kafka commitId: f745dfdcee2b9851 (org.apache.kafka.common.utils.AppInfoParser)
+[2026-12-20 13:47:20,681] INFO Kafka startTimeMs: 1797774440678 (org.apache.kafka.common.utils.AppInfoParser)
+[2026-12-20 13:47:20,684] INFO [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)
+~ # echo 

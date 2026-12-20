@@ -1,0 +1,2 @@
+2026-12-20T13:48:29.580+00:00 vacancies partitions=1 replication=1 retention=7 days
+2026-12-20T13:48:29.580+00:00 answers partitions=1 replication=1 retention=7 days
